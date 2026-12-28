@@ -1,0 +1,40 @@
+{
+  "exp": "exp-046-scale",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p39_scale.py"
+  ],
+  "exit_code": 0,
+  "start": "1798227909",
+  "end": "1798250495",
+  "git_rev": "779fa2aa5fd9b98e33cd70676fdf01df0fd8d010",
+  "git_dirty": true,
+  "metrics_sha256": "1299cacee1afb9f1a5768b4439ef28680861ebb5347cbd409d28bd7d94c988bc",
+  "code_hash": "c21619f5ed3b09ca5e3a5502bd5cadf2d9893500d76b02c5c1e3ab3ccbd6c869",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": "36",
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

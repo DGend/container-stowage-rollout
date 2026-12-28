@@ -1,0 +1,683 @@
+{
+ "rand144_new_rule_unplaced": 0.006944444444444444,
+ "rand144_new_rule_overstow": 9.38888888888889,
+ "rand144_new_rule_lcg": 0.014448217667241652,
+ "rand144_new_rule_decision_s": 0.0002711028787156925,
+ "rand144_new_rule_C": 13.68886446594339,
+ "rand144_new_gate_rule_unplaced": 0.0,
+ "rand144_new_gate_rule_overstow": 2.798611111111111,
+ "rand144_new_gate_rule_lcg": 0.001409400480811355,
+ "rand144_new_gate_rule_decision_s": 0.06944832527710594,
+ "rand144_new_gate_rule_C": 3.204518449584781,
+ "rand144_new_policy_unplaced": 0.0,
+ "rand144_new_policy_overstow": 0.8732638888888888,
+ "rand144_new_policy_lcg": 0.006350948639655216,
+ "rand144_new_policy_decision_s": 0.000440518782883679,
+ "rand144_new_policy_C": 2.7023370971095924,
+ "rand144_new_gate_policy_unplaced": 0.0,
+ "rand144_new_gate_policy_overstow": 0.1111111111111111,
+ "rand144_new_gate_policy_lcg": 0.0011166547113911943,
+ "rand144_new_gate_policy_decision_s": 0.14576278095435324,
+ "rand144_new_gate_policy_C": 0.4327076679917757,
+ "rand144_new_switch_unplaced": 0.0,
+ "rand144_new_switch_overstow": 1.6458333333333333,
+ "rand144_new_switch_lcg": 0.004182748071621684,
+ "rand144_new_switch_decision_s": 0.05804984600557697,
+ "rand144_new_switch_C": 2.8504647779603784,
+ "rand144_new_learn": 2.7718107815930058,
+ "rand144_new_learn_ci": [
+  0.7492647426403025,
+  5.646253871329714
+ ],
+ "rand144_new_learn_lists_better": 4,
+ "rand144_new_learn_VMMed1": 3.02693721061824,
+ "rand144_new_learn_VLHigh1": 5.910338589940173,
+ "rand144_new_learn_VLMed1": 0.6997379146000556,
+ "rand144_new_learn_VMMed3": 1.4502294112135539,
+ "rand144_new_learn_lex": 0.5052083333333334,
+ "rand144_new_learn_lex_ci": [
+  0.3055555555555556,
+  0.6951009114583336
+ ],
+ "rand144_new_learn_W": 1,
+ "rand144_new_solve": 13.256156797951613,
+ "rand144_new_solve_ci": [
+  7.919242363916744,
+  20.84162493317444
+ ],
+ "rand144_new_solve_lists_better": 4,
+ "rand144_new_solve_VMMed1": 11.46010057299925,
+ "rand144_new_solve_VLHigh1": 22.099117001649965,
+ "rand144_new_solve_VLMed1": 7.68702171169258,
+ "rand144_new_solve_VMMed3": 11.778387905464658,
+ "rand144_new_solve_lex": 0.7717013888888888,
+ "rand144_new_solve_lex_ci": [
+  0.5327311197916667,
+  0.9513888888888888
+ ],
+ "rand144_new_solve_W": 1,
+ "rand144_new_gate": 10.484346016358607,
+ "rand144_new_gate_ci": [
+  6.832426132160617,
+  15.6252895600501
+ ],
+ "rand144_new_gate_lists_better": 4,
+ "rand144_new_gate_VMMed1": 8.433163362381011,
+ "rand144_new_gate_VLHigh1": 16.18877841170979,
+ "rand144_new_gate_VLMed1": 6.987283797092525,
+ "rand144_new_gate_VMMed3": 10.328158494251106,
+ "rand144_new_gate_lex": 0.6319444444444444,
+ "rand144_new_gate_lex_ci": [
+  0.3611111111111111,
+  0.8541666666666666
+ ],
+ "rand144_new_plain": 10.986527368833798,
+ "rand144_new_plain_ci": [
+  6.199969157087108,
+  17.72752968998927
+ ],
+ "rand144_new_plain_lists_better": 4,
+ "rand144_new_plain_VMMed1": 9.61355052044612,
+ "rand144_new_plain_VLHigh1": 18.75859131108669,
+ "rand144_new_plain_VLMed1": 6.044501570724084,
+ "rand144_new_plain_VMMed3": 9.529466073078293,
+ "rand144_new_plain_lex": 0.7074652777777778,
+ "rand144_new_plain_lex_ci": [
+  0.4403157552083333,
+  0.8967013888888888
+ ],
+ "rand144_new_switch": 10.83839968798301,
+ "rand144_new_switch_ci": [
+  5.691233007195103,
+  17.477443151399008
+ ],
+ "rand144_new_switch_lists_better": 4,
+ "rand144_new_switch_VMMed1": 9.771452207733327,
+ "rand144_new_switch_VLHigh1": 18.27261847785658,
+ "rand144_new_switch_VLMed1": 5.288172364835357,
+ "rand144_new_switch_VMMed3": 10.021355701506781,
+ "rand144_new_switch_lex": 0.6501736111111112,
+ "rand144_new_switch_lex_ci": [
+  0.3081597222222222,
+  0.8886773003472225
+ ],
+ "rand144_new_info": -0.5021813524751889,
+ "rand144_new_info_ci": [
+  -2.5939781337156367,
+  1.1323436337548212
+ ],
+ "rand144_new_info_lists_better": 2,
+ "rand144_new_info_VMMed1": -1.1803871580651097,
+ "rand144_new_info_VLHigh1": -2.5698128993768967,
+ "rand144_new_info_VLMed1": 0.9427822263684402,
+ "rand144_new_info_VMMed3": 0.7986924211728106,
+ "rand144_new_info_lex": -0.3151041666666667,
+ "rand144_new_info_lex_ci": [
+  -0.5078125,
+  -0.10416666666666667
+ ],
+ "rand144_seen_rule_unplaced": 0.0,
+ "rand144_seen_rule_overstow": 6.847222222222222,
+ "rand144_seen_rule_lcg": 0.011377925980824844,
+ "rand144_seen_rule_decision_s": 0.00026634604793299046,
+ "rand144_seen_rule_C": 10.124064904699784,
+ "rand144_seen_gate_rule_unplaced": 0.0,
+ "rand144_seen_gate_rule_overstow": 1.2222222222222223,
+ "rand144_seen_gate_rule_lcg": 0.0016030768885233707,
+ "rand144_seen_gate_rule_decision_s": 0.06853229510841317,
+ "rand144_seen_gate_rule_C": 1.6839083661169534,
+ "rand144_seen_policy_unplaced": 0.0,
+ "rand144_seen_policy_overstow": 0.6006944444444444,
+ "rand144_seen_policy_lcg": 0.006161558505811075,
+ "rand144_seen_policy_decision_s": 0.0004421053671881424,
+ "rand144_seen_policy_C": 2.3752232941180327,
+ "rand144_seen_gate_policy_unplaced": 0.0,
+ "rand144_seen_gate_policy_overstow": 0.09027777777777778,
+ "rand144_seen_gate_policy_lcg": 0.0009570032713008389,
+ "rand144_seen_gate_policy_decision_s": 0.14451030103627677,
+ "rand144_seen_gate_policy_C": 0.3658947199124196,
+ "rand144_seen_switch_unplaced": 0.0,
+ "rand144_seen_switch_overstow": 1.4913194444444444,
+ "rand144_seen_switch_lcg": 0.005023728373076207,
+ "rand144_seen_switch_decision_s": 0.05640143140505663,
+ "rand144_seen_switch_C": 2.938153215890393,
+ "rand144_seen_learn": 1.3180136462045335,
+ "rand144_seen_learn_ci": [
+  0.0017070934743271605,
+  3.2694640335077025
+ ],
+ "rand144_seen_learn_lists_better": 2,
+ "rand144_seen_learn_VSLow1": 2.5017212838733847,
+ "rand144_seen_learn_VSLow3": 0.13430600853568275,
+ "rand144_seen_learn_lex": 0.265625,
+ "rand144_seen_learn_lex_ci": [
+  0.038617621527777785,
+  0.5295138888888888
+ ],
+ "rand144_seen_learn_W": 1,
+ "rand144_seen_solve": 9.758170184787364,
+ "rand144_seen_solve_ci": [
+  3.948591188667168,
+  16.605000215332016
+ ],
+ "rand144_seen_solve_lists_better": 2,
+ "rand144_seen_solve_VSLow1": 14.282221073198091,
+ "rand144_seen_solve_VSLow3": 5.234119296376638,
+ "rand144_seen_solve_lex": 0.6284722222222222,
+ "rand144_seen_solve_lex_ci": [
+  0.26778428819444444,
+  0.9479166666666666
+ ],
+ "rand144_seen_solve_W": 1,
+ "rand144_seen_gate": 8.440156538582832,
+ "rand144_seen_gate_ci": [
+  3.8349394950653752,
+  13.92515132118398
+ ],
+ "rand144_seen_gate_lists_better": 2,
+ "rand144_seen_gate_VSLow1": 11.780499789324706,
+ "rand144_seen_gate_VSLow3": 5.099813287840956,
+ "rand144_seen_gate_lex": 0.5416666666666666,
+ "rand144_seen_gate_lex_ci": [
+  0.18055555555555555,
+  0.8888888888888888
+ ],
+ "rand144_seen_plain": 7.748841610581751,
+ "rand144_seen_plain_ci": [
+  2.0951407704316107,
+  14.316839865173627
+ ],
+ "rand144_seen_plain_lists_better": 2,
+ "rand144_seen_plain_VSLow1": 12.072605068557541,
+ "rand144_seen_plain_VSLow3": 3.425078152605961,
+ "rand144_seen_plain_lex": 0.515625,
+ "rand144_seen_plain_lex_ci": [
+  0.0625,
+  0.9045138888888888
+ ],
+ "rand144_seen_switch": 7.185911688809392,
+ "rand144_seen_switch_ci": [
+  1.9078965615772292,
+  13.745852292072186
+ ],
+ "rand144_seen_switch_lists_better": 2,
+ "rand144_seen_switch_VSLow1": 11.33873776625147,
+ "rand144_seen_switch_VSLow3": 3.033085611367313,
+ "rand144_seen_switch_lex": 0.4548611111111111,
+ "rand144_seen_switch_lex_ci": [
+  0.06944444444444445,
+  0.8329101562500006
+ ],
+ "rand144_seen_info": 0.6913149280010793,
+ "rand144_seen_info_ci": [
+  -1.0242665218082572,
+  1.9489328276880347
+ ],
+ "rand144_seen_info_lists_better": 1,
+ "rand144_seen_info_VSLow1": -0.2921052792328352,
+ "rand144_seen_info_VSLow3": 1.674735135234994,
+ "rand144_seen_info_lex": -0.08680555555555555,
+ "rand144_seen_info_lex_ci": [
+  -0.39498697916666664,
+  0.1836046006944451
+ ],
+ "rand184_new_rule_unplaced": 0.3055555555555556,
+ "rand184_new_rule_overstow": 11.194444444444445,
+ "rand184_new_rule_lcg": 0.022023964502168127,
+ "rand184_new_rule_decision_s": 0.0002252048992697635,
+ "rand184_new_rule_C": 25.410374492353426,
+ "rand184_new_gate_rule_unplaced": 0.013888888888888888,
+ "rand184_new_gate_rule_overstow": 8.20138888888889,
+ "rand184_new_gate_rule_lcg": 0.0034804937642725323,
+ "rand184_new_gate_rule_decision_s": 0.07535711397588253,
+ "rand184_new_gate_rule_C": 9.75998837191896,
+ "rand184_new_policy_unplaced": 0.4201388888888889,
+ "rand184_new_policy_overstow": 16.413194444444443,
+ "rand184_new_policy_lcg": 0.021770063568855698,
+ "rand184_new_policy_decision_s": 0.0004473155588021004,
+ "rand184_new_policy_C": 32.82735561556112,
+ "rand184_new_gate_policy_unplaced": 0.020833333333333332,
+ "rand184_new_gate_policy_overstow": 13.02517361111111,
+ "rand184_new_gate_policy_lcg": 0.004861529841551708,
+ "rand184_new_gate_policy_decision_s": 0.18433194593103197,
+ "rand184_new_gate_policy_C": 15.230883259468808,
+ "rand184_new_switch_unplaced": 0.2465277777777778,
+ "rand184_new_switch_overstow": 11.352430555555555,
+ "rand184_new_switch_lcg": 0.01752143236310015,
+ "rand184_new_switch_decision_s": 0.08282227464776265,
+ "rand184_new_switch_C": 22.730873220731965,
+ "rand184_new_learn": -5.470894887549847,
+ "rand184_new_learn_ci": [
+  -8.691647094441167,
+  -2.812065178378845
+ ],
+ "rand184_new_learn_lists_better": 0,
+ "rand184_new_learn_VMMed1": -3.5258680544827095,
+ "rand184_new_learn_VLHigh1": -7.973815776407879,
+ "rand184_new_learn_VLMed1": -3.5726002893165623,
+ "rand184_new_learn_VMMed3": -6.811295429992238,
+ "rand184_new_learn_lex": -0.5182291666666666,
+ "rand184_new_learn_lex_ci": [
+  -0.6987847222222222,
+  -0.29882269965277747
+ ],
+ "rand184_new_learn_W": 0,
+ "rand184_new_solve": 10.179491232884617,
+ "rand184_new_solve_ci": [
+  6.779427598343164,
+  13.631231264164683
+ ],
+ "rand184_new_solve_lists_better": 4,
+ "rand184_new_solve_VMMed1": 8.80893964375621,
+ "rand184_new_solve_VLHigh1": 9.181567909134136,
+ "rand184_new_solve_VLMed1": 11.795338114535285,
+ "rand184_new_solve_VMMed3": 10.932119264112835,
+ "rand184_new_solve_lex": 0.1032986111111111,
+ "rand184_new_solve_lex_ci": [
+  -0.10482313368055556,
+  0.3029513888888889
+ ],
+ "rand184_new_solve_W": 1,
+ "rand184_new_gate": 15.650386120434465,
+ "rand184_new_gate_ci": [
+  12.148392131857193,
+  19.685282770418333
+ ],
+ "rand184_new_gate_lists_better": 4,
+ "rand184_new_gate_VMMed1": 12.334807698238919,
+ "rand184_new_gate_VLHigh1": 17.15538368554202,
+ "rand184_new_gate_VLMed1": 15.36793840385185,
+ "rand184_new_gate_VMMed3": 17.74341469410507,
+ "rand184_new_gate_lex": 0.5555555555555556,
+ "rand184_new_gate_lex_ci": [
+  0.36280381944444445,
+  0.7430555555555556
+ ],
+ "rand184_new_plain": -7.416981123207699,
+ "rand184_new_plain_ci": [
+  -15.011031670614022,
+  -2.335199284548788
+ ],
+ "rand184_new_plain_lists_better": 0,
+ "rand184_new_plain_VMMed1": -5.57143807331947,
+ "rand184_new_plain_VLHigh1": -15.470469885805706,
+ "rand184_new_plain_VLMed1": -3.952547023449869,
+ "rand184_new_plain_VMMed3": -4.673469510255747,
+ "rand184_new_plain_lex": -0.4791666666666667,
+ "rand184_new_plain_lex_ci": [
+  -0.6662434895833333,
+  -0.3012152777777778
+ ],
+ "rand184_new_switch": 2.6795012716214606,
+ "rand184_new_switch_ci": [
+  1.4725710564762091,
+  4.1667948002213455
+ ],
+ "rand184_new_switch_lists_better": 4,
+ "rand184_new_switch_VMMed1": 2.3090790178339695,
+ "rand184_new_switch_VLHigh1": 2.037183036522153,
+ "rand184_new_switch_VLMed1": 3.613592778020264,
+ "rand184_new_switch_VMMed3": 2.758150254109456,
+ "rand184_new_switch_lex": 0.07291666666666667,
+ "rand184_new_switch_lex_ci": [
+  -0.06749674479166666,
+  0.21419813368055585
+ ],
+ "rand184_new_info": 23.06736724364216,
+ "rand184_new_info_ci": [
+  17.19337601899484,
+  31.839308638453982
+ ],
+ "rand184_new_info_lists_better": 4,
+ "rand184_new_info_VMMed1": 17.90624577155839,
+ "rand184_new_info_VLHigh1": 32.625853571347726,
+ "rand184_new_info_VLMed1": 19.320485427301715,
+ "rand184_new_info_VMMed3": 22.416884204360816,
+ "rand184_new_info_lex": 0.8315972222222222,
+ "rand184_new_info_lex_ci": [
+  0.6979166666666666,
+  0.934684244791667
+ ],
+ "rand184_seen_rule_unplaced": 0.20833333333333334,
+ "rand184_seen_rule_overstow": 9.055555555555555,
+ "rand184_seen_rule_lcg": 0.03881123701416455,
+ "rand184_seen_rule_decision_s": 0.00023125347191868529,
+ "rand184_seen_rule_C": 27.504757443434777,
+ "rand184_seen_gate_rule_unplaced": 0.0,
+ "rand184_seen_gate_rule_overstow": 5.652777777777778,
+ "rand184_seen_gate_rule_lcg": 0.004263133638055588,
+ "rand184_seen_gate_rule_decision_s": 0.07547354136601755,
+ "rand184_seen_gate_rule_C": 7.221610956582235,
+ "rand184_seen_policy_unplaced": 0.2170138888888889,
+ "rand184_seen_policy_overstow": 12.253472222222221,
+ "rand184_seen_policy_lcg": 0.018297577344518902,
+ "rand184_seen_policy_decision_s": 0.0004466294097016558,
+ "rand184_seen_policy_C": 23.327258462782954,
+ "rand184_seen_gate_policy_unplaced": 0.022569444444444444,
+ "rand184_seen_gate_policy_overstow": 8.616319444444445,
+ "rand184_seen_gate_policy_lcg": 0.004089292984460642,
+ "rand184_seen_gate_policy_decision_s": 0.18321192262818098,
+ "rand184_seen_gate_policy_C": 10.57256815161485,
+ "rand184_seen_switch_unplaced": 0.14583333333333334,
+ "rand184_seen_switch_overstow": 9.73263888888889,
+ "rand184_seen_switch_lcg": 0.015566586462452228,
+ "rand184_seen_switch_decision_s": 0.0712329330327296,
+ "rand184_seen_switch_C": 18.377809373737975,
+ "rand184_seen_learn": -3.350957195032615,
+ "rand184_seen_learn_ci": [
+  -5.004772330487862,
+  -1.2839477395991203
+ ],
+ "rand184_seen_learn_lists_better": 0,
+ "rand184_seen_learn_VSLow1": -3.967784995642935,
+ "rand184_seen_learn_VSLow3": -2.734129394422295,
+ "rand184_seen_learn_lex": -0.5243055555555556,
+ "rand184_seen_learn_lex_ci": [
+  -0.8159722222222222,
+  -0.18055555555555555
+ ],
+ "rand184_seen_learn_W": 0,
+ "rand184_seen_solve": 16.932189291819927,
+ "rand184_seen_solve_ci": [
+  9.651850537076228,
+  23.37167480041199
+ ],
+ "rand184_seen_solve_lists_better": 2,
+ "rand184_seen_solve_VSLow1": 21.077504176210134,
+ "rand184_seen_solve_VSLow3": 12.786874407429718,
+ "rand184_seen_solve_lex": 0.1701388888888889,
+ "rand184_seen_solve_lex_ci": [
+  -0.2986111111111111,
+  0.6241536458333345
+ ],
+ "rand184_seen_solve_W": 1,
+ "rand184_seen_gate": 20.283146486852544,
+ "rand184_seen_gate_ci": [
+  12.720402412636664,
+  27.301944655520717
+ ],
+ "rand184_seen_gate_lists_better": 2,
+ "rand184_seen_gate_VSLow1": 25.04528917185307,
+ "rand184_seen_gate_VSLow3": 15.521003801852013,
+ "rand184_seen_gate_lex": 0.5555555555555556,
+ "rand184_seen_gate_lex_ci": [
+  0.25,
+  0.8194444444444444
+ ],
+ "rand184_seen_plain": 4.177498980651823,
+ "rand184_seen_plain_ci": [
+  -7.435744105305823,
+  14.654992677664564
+ ],
+ "rand184_seen_plain_lists_better": 1,
+ "rand184_seen_plain_VSLow1": 12.12362332584691,
+ "rand184_seen_plain_VSLow3": -3.7686253645432646,
+ "rand184_seen_plain_lex": -0.359375,
+ "rand184_seen_plain_lex_ci": [
+  -0.59375,
+  -0.10458984374999937
+ ],
+ "rand184_seen_switch": 9.126948069696802,
+ "rand184_seen_switch_ci": [
+  0.9138554325028929,
+  17.84600448732542
+ ],
+ "rand184_seen_switch_lists_better": 2,
+ "rand184_seen_switch_VSLow1": 15.597977831788764,
+ "rand184_seen_switch_VSLow3": 2.655918307604838,
+ "rand184_seen_switch_lex": -0.05555555555555555,
+ "rand184_seen_switch_lex_ci": [
+  -0.4561740451388889,
+  0.2777777777777778
+ ],
+ "rand184_seen_info": 16.10564750620072,
+ "rand184_seen_info_ci": [
+  11.517358088443375,
+  22.79198017927271
+ ],
+ "rand184_seen_info_lists_better": 2,
+ "rand184_seen_info_VSLow1": 12.921665846006164,
+ "rand184_seen_info_VSLow3": 19.289629166395276,
+ "rand184_seen_info_lex": 0.8472222222222222,
+ "rand184_seen_info_lex_ci": [
+  0.7104926215277778,
+  0.9496527777777778
+ ],
+ "desc184_new_rule_unplaced": 0.0763888888888889,
+ "desc184_new_rule_overstow": 0.3888888888888889,
+ "desc184_new_rule_lcg": 0.013396042956253497,
+ "desc184_new_rule_decision_s": 0.00027296592666962413,
+ "desc184_new_rule_C": 6.846410474567945,
+ "desc184_new_gate_rule_unplaced": 0.0,
+ "desc184_new_gate_rule_overstow": 0.2013888888888889,
+ "desc184_new_gate_rule_lcg": 0.0016783450096166093,
+ "desc184_new_gate_rule_decision_s": 0.08386382760616998,
+ "desc184_new_gate_rule_C": 0.8190198524278018,
+ "desc184_new_policy_unplaced": 0.1371527777777778,
+ "desc184_new_policy_overstow": 0.453125,
+ "desc184_new_policy_lcg": 0.0160669367073626,
+ "desc184_new_policy_decision_s": 0.00044618096835651825,
+ "desc184_new_policy_C": 9.108813263864988,
+ "desc184_new_gate_policy_unplaced": 0.0008680555555555555,
+ "desc184_new_gate_policy_overstow": 0.08940972222222222,
+ "desc184_new_gate_policy_lcg": 0.0013898609369495775,
+ "desc184_new_gate_policy_decision_s": 0.17961822328620491,
+ "desc184_new_gate_policy_C": 0.6182396581307783,
+ "desc184_new_switch_unplaced": 0.03125,
+ "desc184_new_switch_overstow": 0.4331597222222222,
+ "desc184_new_switch_lcg": 0.0068065221250691805,
+ "desc184_new_switch_decision_s": 0.08186989780959882,
+ "desc184_new_switch_C": 3.56295986424768,
+ "desc184_new_learn": 0.2007801942970236,
+ "desc184_new_learn_ci": [
+  -0.15811838702528555,
+  0.7756541035756636
+ ],
+ "desc184_new_learn_lists_better": 2,
+ "desc184_new_learn_VMMed1": -0.07652267513264066,
+ "desc184_new_learn_VLHigh1": 0.577660884989335,
+ "desc184_new_learn_VLMed1": -0.009163084183383678,
+ "desc184_new_learn_VMMed3": 0.3111456515147836,
+ "desc184_new_learn_lex": 0.04513888888888889,
+ "desc184_new_learn_lex_ci": [
+  -0.0015245225694444425,
+  0.19336480034722253
+ ],
+ "desc184_new_solve": 6.228170816437167,
+ "desc184_new_solve_ci": [
+  3.735333495886241,
+  9.632487785467749
+ ],
+ "desc184_new_solve_lists_better": 4,
+ "desc184_new_solve_VMMed1": 3.963717047932431,
+ "desc184_new_solve_VLHigh1": 9.42130705097122,
+ "desc184_new_solve_VLMed1": 4.950459598524729,
+ "desc184_new_solve_VMMed3": 6.577199568320289,
+ "desc184_new_solve_lex": 0.12760416666666666,
+ "desc184_new_solve_lex_ci": [
+  0.0,
+  0.35526801215277876
+ ],
+ "desc184_new_gate": 6.027390622140143,
+ "desc184_new_gate_ci": [
+  3.7643962557854698,
+  9.095775017804467
+ ],
+ "desc184_new_gate_lists_better": 4,
+ "desc184_new_gate_VMMed1": 4.0402397230650715,
+ "desc184_new_gate_VLHigh1": 8.843646165981887,
+ "desc184_new_gate_VLMed1": 4.959622682708112,
+ "desc184_new_gate_VMMed3": 6.266053916805505,
+ "desc184_new_gate_lex": 0.1111111111111111,
+ "desc184_new_gate_lex_ci": [
+  0.0,
+  0.3125
+ ],
+ "desc184_new_plain": -2.262402789297043,
+ "desc184_new_plain_ci": [
+  -8.1432839094674,
+  1.2827376568899893
+ ],
+ "desc184_new_plain_lists_better": 1,
+ "desc184_new_plain_VMMed1": -2.224874449750785,
+ "desc184_new_plain_VLHigh1": 0.06933024925776445,
+ "desc184_new_plain_VLMed1": -3.025854974216283,
+ "desc184_new_plain_VMMed3": -3.8682119824788685,
+ "desc184_new_plain_lex": -0.08506944444444445,
+ "desc184_new_plain_lex_ci": [
+  -0.21159396701388888,
+  0.020621744791666983
+ ],
+ "desc184_new_switch": 3.2834506103202656,
+ "desc184_new_switch_ci": [
+  1.7541992628258065,
+  5.125569118384528
+ ],
+ "desc184_new_switch_lists_better": 4,
+ "desc184_new_switch_VMMed1": 2.522651660863909,
+ "desc184_new_switch_VLHigh1": 3.5223619908314023,
+ "desc184_new_switch_VLMed1": 2.806723602516217,
+ "desc184_new_switch_VMMed3": 4.282065187069534,
+ "desc184_new_switch_lex": 0.013888888888888888,
+ "desc184_new_switch_lex_ci": [
+  -0.08246527777777778,
+  0.0842013888888889
+ ],
+ "desc184_new_info": 8.289793411437186,
+ "desc184_new_info_ci": [
+  4.577327405544816,
+  13.87523596174546
+ ],
+ "desc184_new_info_lists_better": 4,
+ "desc184_new_info_VMMed1": 6.265114172815856,
+ "desc184_new_info_VLHigh1": 8.774315916724122,
+ "desc184_new_info_VLMed1": 7.985477656924394,
+ "desc184_new_info_VMMed3": 10.134265899284372,
+ "desc184_new_info_lex": 0.19618055555555555,
+ "desc184_new_info_lex_ci": [
+  0.030593532986111113,
+  0.4168999565972232
+ ],
+ "desc184_seen_rule_unplaced": 0.013888888888888888,
+ "desc184_seen_rule_overstow": 0.041666666666666664,
+ "desc184_seen_rule_lcg": 0.008596242465415217,
+ "desc184_seen_rule_decision_s": 0.00026998569587747845,
+ "desc184_seen_rule_C": 3.4828616717172514,
+ "desc184_seen_gate_rule_unplaced": 0.0,
+ "desc184_seen_gate_rule_overstow": 0.1527777777777778,
+ "desc184_seen_gate_rule_lcg": 0.002060872494139188,
+ "desc184_seen_gate_rule_decision_s": 0.08527198405638768,
+ "desc184_seen_gate_rule_C": 0.9111788556209989,
+ "desc184_seen_policy_unplaced": 0.059027777777777776,
+ "desc184_seen_policy_overstow": 0.21875,
+ "desc184_seen_policy_lcg": 0.008085937572212614,
+ "desc184_seen_policy_decision_s": 0.0004460173194468979,
+ "desc184_seen_policy_C": 4.374930582129796,
+ "desc184_seen_gate_policy_unplaced": 0.0,
+ "desc184_seen_gate_policy_overstow": 0.0954861111111111,
+ "desc184_seen_gate_policy_lcg": 0.001453155089696245,
+ "desc184_seen_gate_policy_decision_s": 0.17971970647821658,
+ "desc184_seen_gate_policy_C": 0.6302471841193289,
+ "desc184_seen_switch_unplaced": 0.008680555555555556,
+ "desc184_seen_switch_overstow": 0.0798611111111111,
+ "desc184_seen_switch_lcg": 0.006029473743714477,
+ "desc184_seen_switch_decision_s": 0.08044134648695055,
+ "desc184_seen_switch_C": 2.4723185599091493,
+ "desc184_seen_learn": 0.28093167150166987,
+ "desc184_seen_learn_ci": [
+  -0.18709979093257262,
+  1.1566480816023956
+ ],
+ "desc184_seen_learn_lists_better": 1,
+ "desc184_seen_learn_VSLow1": -0.1344497675882985,
+ "desc184_seen_learn_VSLow3": 0.6963131105916384,
+ "desc184_seen_learn_lex": 0.03819444444444445,
+ "desc184_seen_learn_lex_ci": [
+  -0.041666666666666664,
+  0.18186848958333396
+ ],
+ "desc184_seen_solve": 2.8526144875979234,
+ "desc184_seen_solve_ci": [
+  0.8401260288086985,
+  5.282831709237629
+ ],
+ "desc184_seen_solve_lists_better": 2,
+ "desc184_seen_solve_VSLow1": 1.4421912415200369,
+ "desc184_seen_solve_VSLow3": 4.26303773367581,
+ "desc184_seen_solve_lex": 0.013888888888888888,
+ "desc184_seen_solve_lex_ci": [
+  -0.06770833333333333,
+  0.13020833333333334
+ ],
+ "desc184_seen_gate": 2.5716828160962524,
+ "desc184_seen_gate_ci": [
+  0.9712464139192031,
+  4.685311224550673
+ ],
+ "desc184_seen_gate_lists_better": 2,
+ "desc184_seen_gate_VSLow1": 1.5766410091083354,
+ "desc184_seen_gate_VSLow3": 3.56672462308417,
+ "desc184_seen_gate_lex": -0.027777777777777776,
+ "desc184_seen_gate_lex_ci": [
+  -0.16666666666666666,
+  0.06944444444444445
+ ],
+ "desc184_seen_plain": -0.8920689104125441,
+ "desc184_seen_plain_ci": [
+  -3.2790633660351927,
+  0.6655701018511867
+ ],
+ "desc184_seen_plain_lists_better": 0,
+ "desc184_seen_plain_VSLow1": -0.4062669828863188,
+ "desc184_seen_plain_VSLow3": -1.3778708379387694,
+ "desc184_seen_plain_lex": -0.10243055555555555,
+ "desc184_seen_plain_lex_ci": [
+  -0.32249348958333335,
+  0.015625
+ ],
+ "desc184_seen_switch": 1.0105431118081025,
+ "desc184_seen_switch_ci": [
+  0.13217934139617177,
+  2.41264322700958
+ ],
+ "desc184_seen_switch_lists_better": 2,
+ "desc184_seen_switch_VSLow1": 0.49496460327184977,
+ "desc184_seen_switch_VSLow3": 1.5261216203443553,
+ "desc184_seen_switch_lex": 0.001736111111111111,
+ "desc184_seen_switch_lex_ci": [
+  -0.06076388888888889,
+  0.078125
+ ],
+ "desc184_seen_info": 3.463751726508797,
+ "desc184_seen_info_ci": [
+  1.6885293580031597,
+  6.378243289858039
+ ],
+ "desc184_seen_info_lists_better": 2,
+ "desc184_seen_info_VSLow1": 1.982907991994654,
+ "desc184_seen_info_VSLow3": 4.9445954610229395,
+ "desc184_seen_info_lex": 0.08680555555555555,
+ "desc184_seen_info_lex_ci": [
+  -0.03213975694444444,
+  0.27824435763889077
+ ],
+ "rand144_dropped_VMMed3": 0,
+ "rand144_dropped_VLHigh1": 0,
+ "rand144_dropped_VSLow1": 0,
+ "rand144_dropped_VSLow3": 0,
+ "rand144_dropped_VMMed1": 0,
+ "rand144_dropped_VLMed1": 0,
+ "rand184_dropped_VSLow1": 0,
+ "desc184_dropped_VSLow1": 0,
+ "desc184_dropped_VLHigh1": 16,
+ "desc184_dropped_VMMed3": 22,
+ "desc184_dropped_VMMed1": 3,
+ "rand184_dropped_VMMed1": 3,
+ "rand184_dropped_VMMed3": 22,
+ "rand184_dropped_VSLow3": 143,
+ "rand184_dropped_VLMed1": 42,
+ "desc184_dropped_VSLow3": 143,
+ "desc184_dropped_VLMed1": 42,
+ "rand184_dropped_VLHigh1": 16,
+ "sota_axes_na": "\ud559\uc2b5\uc758 \ubaab\uacfc \ud574\uacb0\ucc45 \ud6c4\ubcf4\uc758 \ube44\uad50. \uc678\ubd80 \ubc29\ubc95\uacfc\uc758 \ube44\uad50\uac00 \uc544\ub2c8\ub2e4"
+}

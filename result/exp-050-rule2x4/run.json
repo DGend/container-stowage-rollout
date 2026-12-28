@@ -1,0 +1,41 @@
+{
+  "exp": "exp-050-rule2x4",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p43_rule2x4.py"
+  ],
+  "exit_code": 0,
+  "start": "1798344898",
+  "end": "1798345005",
+  "git_rev": "b4ca127e02e266a11b5047029f3aff3811791183",
+  "git_dirty": true,
+  "metrics_sha256": "cb0195114189cc087485116c8048b5af2e4aaadd46ddc9708ad45f6e9cfa2626",
+  "code_hash": "1ea9c0ec0c4ebbe0a96f2a0c8ecf75122e87ce6d0a9ceb78ee952b002364329d",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

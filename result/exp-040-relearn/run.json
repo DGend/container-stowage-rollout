@@ -1,0 +1,42 @@
+{
+  "exp": "exp-040-relearn",
+  "cmd": [
+    "nice",
+    "-n",
+    "10",
+    "taskset",
+    "-c",
+    "8-39",
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p33_relearn.py"
+  ],
+  "exit_code": 0,
+  "start": "1798160106",
+  "end": "1798171557",
+  "git_rev": "7a93e6a71ab48d4837ce19c1ae26e725aaecc08d",
+  "git_dirty": true,
+  "metrics_sha256": "e6482975b8f5dab71726f09c5122f7cd4bb18dc49976321f75df03fd2906f89e",
+  "code_hash": "9b0bfa24bf53200c8157b62fa9ff8aaa701b1533a43f431bec8a977899702788",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

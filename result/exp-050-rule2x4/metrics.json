@@ -1,0 +1,39 @@
+{
+ "rand2x4_rule_index": 3,
+ "rand2x4_rule_C": 24.715063576968785,
+ "rand2x4_dev_tight_C": 27.823752481546364,
+ "rand2x4_dev_avoid_C": 42.57121804056571,
+ "rand2x4_dev_soft_C": 27.869246334192297,
+ "rand2x4_dev_reserve_C": 27.20161004074786,
+ "rand2x4_dev_softbal_C": 27.869246334192297,
+ "rand2x4_dev_keep_C": 39.74965289339376,
+ "rand2x4_dev_podbin_C": 48.749682022993326,
+ "rand2x4_rule_unplaced": 0.25925925925925924,
+ "rand2x4_rule_overstow": 12.75462962962963,
+ "rand2x4_rule_lcg": 0.0736440082842823,
+ "rand2x4_solve": 7.794439019435068,
+ "rand2x4_solve_ci": [
+  4.912686531359622,
+  11.139320352962875
+ ],
+ "rand2x4_solve_lists_better": 6,
+ "rand2x4_solve_VMLow2": 8.159703080963151,
+ "rand2x4_solve_VMMed2": 6.510455437910935,
+ "rand2x4_solve_VLLow2": 10.684400621221123,
+ "rand2x4_solve_VLLow3": 6.6161555497060345,
+ "rand2x4_solve_VLMed2": 9.240034138787514,
+ "rand2x4_solve_VLMed3": 5.555885288021651,
+ "rand2x4_plain": 8.543658722665876,
+ "rand2x4_plain_ci": [
+  5.849436877399757,
+  11.626812381939047
+ ],
+ "rand2x4_plain_lists_better": 6,
+ "rand2x4_plain_VMLow2": 9.954260344086345,
+ "rand2x4_plain_VMMed2": 7.600162001657566,
+ "rand2x4_plain_VLLow2": 9.924545482064161,
+ "rand2x4_plain_VLLow3": 6.304329271929685,
+ "rand2x4_plain_VLMed2": 10.024910359057298,
+ "rand2x4_plain_VLMed3": 7.453744877200206,
+ "sota_axes_na": "exp-046 \ud55c \uce78\uc758 \ube44\uad50 \uaddc\uce59 \uc815\uc815. \uc678\ubd80 \ubc29\ubc95\uc740 podbin \ub9cc"
+}

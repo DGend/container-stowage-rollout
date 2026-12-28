@@ -1,0 +1,40 @@
+{
+  "exp": "exp-042-samelook",
+  "cmd": [
+    "nice",
+    "-n",
+    "10",
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p35_samelook.py"
+  ],
+  "exit_code": 0,
+  "start": "1798175089",
+  "end": "1798182300",
+  "git_rev": "d34ab111eb9cc625a82732d1992eb49a92a5f1a2",
+  "git_dirty": true,
+  "metrics_sha256": "507e7064db12247c83b943cc14c8da5a18e6dadd8ad542e1f392ae5b771b6671",
+  "code_hash": "0e45756fe2888626067d2ad818b871d02178064c030e29a318337f26ec62ac58",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": "32",
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

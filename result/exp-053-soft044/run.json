@@ -1,0 +1,41 @@
+{
+  "exp": "exp-053-soft044",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p46_soft044.py"
+  ],
+  "exit_code": 0,
+  "start": "1798376229",
+  "end": "1798376599",
+  "git_rev": "98da1fa51d04e6afa19fd175ce479e87035204e4",
+  "git_dirty": true,
+  "metrics_sha256": "708b1a3f685a1981333183e712c7b12176a8773982d46c7bc565ec0bd73b77e2",
+  "code_hash": "ba611683218f3f5d0553e2fada5b4b6d6eaaf9c8c86e821169513c4b0e62020d",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

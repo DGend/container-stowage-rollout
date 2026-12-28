@@ -1,0 +1,391 @@
+{
+ "044_rand144_solve": 6.919899189632646,
+ "044_rand144_solve_t95": [
+  0.08181257327549574,
+  13.757985805989799
+ ],
+ "044_rand144_solve_t99": [
+  -3.806132788368182,
+  17.645931167633478
+ ],
+ "044_rand144_solve_lists_better": 6,
+ "044_rand144_solve_above0_95": 1,
+ "044_rand144_solve_above0_99": 0,
+ "044_rand144_threshold": 0.05953087961364834,
+ "044_rand144_threshold_t95": [
+  -0.30065254210472014,
+  0.4197143013320168
+ ],
+ "044_rand144_threshold_t99": [
+  -0.5054427915381062,
+  0.6245045507654029
+ ],
+ "044_rand144_threshold_lists_better": 3,
+ "044_rand144_threshold_above0_95": 0,
+ "044_rand144_threshold_above0_99": 0,
+ "044_rand184_solve": 20.020540124250484,
+ "044_rand184_solve_t95": [
+  13.196869803970172,
+  26.844210444530795
+ ],
+ "044_rand184_solve_t99": [
+  9.317121146259717,
+  30.723959102241253
+ ],
+ "044_rand184_solve_lists_better": 6,
+ "044_rand184_solve_above0_95": 1,
+ "044_rand184_solve_above0_99": 1,
+ "044_rand184_threshold": 2.8430859486774227,
+ "044_rand184_threshold_t95": [
+  1.4913896098588886,
+  4.194782287495955
+ ],
+ "044_rand184_threshold_t99": [
+  0.7228527653139265,
+  4.963319132040917
+ ],
+ "044_rand184_threshold_lists_better": 6,
+ "044_rand184_threshold_above0_95": 1,
+ "044_rand184_threshold_above0_99": 1,
+ "044_desc184_solve": 4.643638580155476,
+ "044_desc184_solve_t95": [
+  1.0285475858919404,
+  8.25872957441901
+ ],
+ "044_desc184_solve_t99": [
+  -1.0268923422080656,
+  10.314169502519018
+ ],
+ "044_desc184_solve_lists_better": 6,
+ "044_desc184_solve_above0_95": 1,
+ "044_desc184_solve_above0_99": 0,
+ "044_desc184_threshold": -0.03141818365434075,
+ "044_desc184_threshold_t95": [
+  -0.11884476819248771,
+  0.056008400883806216
+ ],
+ "044_desc184_threshold_t99": [
+  -0.168553086163534,
+  0.10571671885485254
+ ],
+ "044_desc184_threshold_lists_better": 1,
+ "044_desc184_threshold_above0_95": 0,
+ "044_desc184_threshold_above0_99": 0,
+ "044_late184_solve": 11.649510560207855,
+ "044_late184_solve_t95": [
+  2.1109457601871924,
+  21.18807536022852
+ ],
+ "044_late184_solve_t99": [
+  -3.3124161905472818,
+  26.611437310962994
+ ],
+ "044_late184_solve_lists_better": 6,
+ "044_late184_solve_above0_95": 1,
+ "044_late184_solve_above0_99": 0,
+ "044_late184_threshold": 0.5455951572325745,
+ "044_late184_threshold_t95": [
+  -0.3808025131209162,
+  1.4719928275860652
+ ],
+ "044_late184_threshold_t99": [
+  -0.9075263947507073,
+  1.9987167092158564
+ ],
+ "044_late184_threshold_lists_better": 4,
+ "044_late184_threshold_above0_95": 0,
+ "044_late184_threshold_above0_99": 0,
+ "046_rand4x4_solve": 15.763878701637184,
+ "046_rand4x4_solve_t95": [
+  10.819516737233442,
+  20.708240666040933
+ ],
+ "046_rand4x4_solve_t99": [
+  8.008290403860109,
+  23.519466999414266
+ ],
+ "046_rand4x4_solve_lists_better": 6,
+ "046_rand4x4_solve_above0_95": 1,
+ "046_rand4x4_solve_above0_99": 1,
+ "046_rand4x4_threshold": -0.8041819186816395,
+ "046_rand4x4_threshold_t95": [
+  -2.2133817789738357,
+  0.6050179416105566
+ ],
+ "046_rand4x4_threshold_t99": [
+  -3.0146135222726254,
+  1.4062496849093464
+ ],
+ "046_rand4x4_threshold_lists_better": 2,
+ "046_rand4x4_threshold_above0_95": 0,
+ "046_rand4x4_threshold_above0_99": 0,
+ "046_rand8x4_solve": 18.826189807392545,
+ "046_rand8x4_solve_t95": [
+  14.87192481741398,
+  22.780454797371103
+ ],
+ "046_rand8x4_solve_t99": [
+  12.623640013632524,
+  25.02873960115256
+ ],
+ "046_rand8x4_solve_lists_better": 6,
+ "046_rand8x4_solve_above0_95": 1,
+ "046_rand8x4_solve_above0_99": 1,
+ "046_rand8x4_threshold": 3.9088020600562903,
+ "046_rand8x4_threshold_t95": [
+  2.030955823462795,
+  5.786648296649785
+ ],
+ "046_rand8x4_threshold_t99": [
+  0.963264819377041,
+  6.854339300735539
+ ],
+ "046_rand8x4_threshold_lists_better": 6,
+ "046_rand8x4_threshold_above0_95": 1,
+ "046_rand8x4_threshold_above0_99": 1,
+ "046_rand16x4_solve": 38.91930926659136,
+ "046_rand16x4_solve_t95": [
+  13.678389727173258,
+  64.16022880600948
+ ],
+ "046_rand16x4_solve_t99": [
+  -0.6728932489966866,
+  78.51151178217943
+ ],
+ "046_rand16x4_solve_lists_better": 6,
+ "046_rand16x4_solve_above0_95": 1,
+ "046_rand16x4_solve_above0_99": 0,
+ "046_rand16x4_threshold": 11.239844857631644,
+ "046_rand16x4_threshold_t95": [
+  4.763796015361493,
+  17.715893699901798
+ ],
+ "046_rand16x4_threshold_t99": [
+  1.0816952361971168,
+  21.397994479066174
+ ],
+ "046_rand16x4_threshold_lists_better": 6,
+ "046_rand16x4_threshold_above0_95": 1,
+ "046_rand16x4_threshold_above0_99": 1,
+ "046_late4x4_solve": 12.584044702377325,
+ "046_late4x4_solve_t95": [
+  8.955994827122634,
+  16.212094577632016
+ ],
+ "046_late4x4_solve_t99": [
+  6.8931868406653205,
+  18.27490256408933
+ ],
+ "046_late4x4_solve_lists_better": 6,
+ "046_late4x4_solve_above0_95": 1,
+ "046_late4x4_solve_above0_99": 1,
+ "046_late4x4_threshold": -0.47781803111859483,
+ "046_late4x4_threshold_t95": [
+  -1.1767454552734757,
+  0.22110939303628635
+ ],
+ "046_late4x4_threshold_t99": [
+  -1.574136098201039,
+  0.6185000359638497
+ ],
+ "046_late4x4_threshold_lists_better": 1,
+ "046_late4x4_threshold_above0_95": 0,
+ "046_late4x4_threshold_above0_99": 0,
+ "046_late8x4_solve": 12.815599538583173,
+ "046_late8x4_solve_t95": [
+  3.1007250814699585,
+  22.530473995696397
+ ],
+ "046_late8x4_solve_t99": [
+  -2.4228816236767017,
+  28.054080700843055
+ ],
+ "046_late8x4_solve_lists_better": 6,
+ "046_late8x4_solve_above0_95": 1,
+ "046_late8x4_solve_above0_99": 0,
+ "046_late8x4_threshold": 0.8612087641779653,
+ "046_late8x4_threshold_t95": [
+  -0.25398460705700776,
+  1.9764021354129384
+ ],
+ "046_late8x4_threshold_t99": [
+  -0.8880524594087531,
+  2.6104699877646835
+ ],
+ "046_late8x4_threshold_lists_better": 6,
+ "046_late8x4_threshold_above0_95": 0,
+ "046_late8x4_threshold_above0_99": 0,
+ "046_late16x4_solve": 13.206849160294114,
+ "046_late16x4_solve_t95": [
+  -0.6787227897620483,
+  27.092421110350287
+ ],
+ "046_late16x4_solve_t99": [
+  -8.573671784390395,
+  34.98737010497864
+ ],
+ "046_late16x4_solve_lists_better": 6,
+ "046_late16x4_solve_above0_95": 0,
+ "046_late16x4_solve_above0_99": 0,
+ "046_late16x4_threshold": 1.408221812104858,
+ "046_late16x4_threshold_t95": [
+  0.013752829254665366,
+  2.8026907949550504
+ ],
+ "046_late16x4_threshold_t99": [
+  -0.7791033479191534,
+  3.5955469721288695
+ ],
+ "046_late16x4_threshold_lists_better": 6,
+ "046_late16x4_threshold_above0_95": 1,
+ "046_late16x4_threshold_above0_99": 0,
+ "046_rand4x8_solve": 18.528670020844174,
+ "046_rand4x8_solve_t95": [
+  10.772228169842599,
+  26.285111871845743
+ ],
+ "046_rand4x8_solve_t99": [
+  6.362131631240139,
+  30.695208410448203
+ ],
+ "046_rand4x8_solve_lists_better": 6,
+ "046_rand4x8_solve_above0_95": 1,
+ "046_rand4x8_solve_above0_99": 1,
+ "046_rand4x8_threshold": 0.9164580196058395,
+ "046_rand4x8_threshold_t95": [
+  0.14842430450823607,
+  1.6844917347034432
+ ],
+ "046_rand4x8_threshold_t99": [
+  -0.28825824833583114,
+  2.12117428754751
+ ],
+ "046_rand4x8_threshold_lists_better": 5,
+ "046_rand4x8_threshold_above0_95": 1,
+ "046_rand4x8_threshold_above0_99": 0,
+ "046_rand16x2_solve": 17.946747372004612,
+ "046_rand16x2_solve_t95": [
+  12.539339938859133,
+  23.354154805150085
+ ],
+ "046_rand16x2_solve_t99": [
+  9.464838864549042,
+  26.428655879460173
+ ],
+ "046_rand16x2_solve_lists_better": 6,
+ "046_rand16x2_solve_above0_95": 1,
+ "046_rand16x2_solve_above0_99": 1,
+ "046_rand16x2_threshold": 3.402162019540663,
+ "046_rand16x2_threshold_t95": [
+  1.7885329664028213,
+  5.015791072678505
+ ],
+ "046_rand16x2_threshold_t99": [
+  0.8710684848103174,
+  5.933255554271009
+ ],
+ "046_rand16x2_threshold_lists_better": 6,
+ "046_rand16x2_threshold_above0_95": 1,
+ "046_rand16x2_threshold_above0_99": 1,
+ "046_rand2x4_threshold": -0.7492197032308093,
+ "046_rand2x4_threshold_t95": [
+  -1.8923275450898451,
+  0.3938881386282259
+ ],
+ "046_rand2x4_threshold_t99": [
+  -2.542266787009244,
+  1.0438273805476248
+ ],
+ "046_rand2x4_threshold_lists_better": 2,
+ "046_rand2x4_threshold_above0_95": 0,
+ "046_rand2x4_threshold_above0_99": 0,
+ "046_rand8x4_which": 5.3004743893994535,
+ "046_rand8x4_which_t95": [
+  2.396258053660039,
+  8.204690725138867
+ ],
+ "046_rand8x4_which_t99": [
+  0.74500163278669,
+  9.855947146012216
+ ],
+ "046_rand8x4_which_lists_better": 6,
+ "046_rand8x4_which_above0_95": 1,
+ "046_rand8x4_which_above0_99": 1,
+ "048_rand8x4_at64": 3.8760669438597666,
+ "048_rand8x4_at64_t95": [
+  2.1944824882558116,
+  5.557651399463722
+ ],
+ "048_rand8x4_at64_t99": [
+  1.238380459840669,
+  6.513753427878865
+ ],
+ "048_rand8x4_at64_lists_better": 6,
+ "048_rand8x4_at64_above0_95": 1,
+ "048_rand8x4_at64_above0_99": 1,
+ "048_rand16x4_at64": 11.603698314323537,
+ "048_rand16x4_at64_t95": [
+  4.990906961859032,
+  18.216489666788046
+ ],
+ "048_rand16x4_at64_t99": [
+  1.2310582046304521,
+  21.976338424016625
+ ],
+ "048_rand16x4_at64_lists_better": 6,
+ "048_rand16x4_at64_above0_95": 1,
+ "048_rand16x4_at64_above0_99": 1,
+ "048_rand8x4_at256": 0.4771145066199447,
+ "048_rand8x4_at256_t95": [
+  -0.8315550574015149,
+  1.7857840706414043
+ ],
+ "048_rand8x4_at256_t99": [
+  -1.5756280776511529,
+  2.529857090891042
+ ],
+ "048_rand8x4_at256_lists_better": 4,
+ "048_rand8x4_at256_above0_95": 0,
+ "048_rand8x4_at256_above0_99": 0,
+ "048_rand8x4_quarter": -0.56171761917909,
+ "048_rand8x4_quarter_t95": [
+  -1.2228817981584283,
+  0.09944655980024864
+ ],
+ "048_rand8x4_quarter_t99": [
+  -1.5988013129535026,
+  0.4753660745953229
+ ],
+ "048_rand8x4_quarter_lists_better": 1,
+ "048_rand8x4_quarter_above0_95": 0,
+ "048_rand8x4_quarter_above0_99": 0,
+ "048_rand16x4_quarter": 1.360211799080931,
+ "048_rand16x4_quarter_t95": [
+  0.6190813160917358,
+  2.101342282070126
+ ],
+ "048_rand16x4_quarter_t99": [
+  0.1976951907949449,
+  2.522728407366917
+ ],
+ "048_rand16x4_quarter_lists_better": 6,
+ "048_rand16x4_quarter_above0_95": 1,
+ "048_rand16x4_quarter_above0_99": 1,
+ "050_rand2x4_solve": 7.794439019435068,
+ "050_rand2x4_solve_t95": [
+  5.7691027443979195,
+  9.819775294472215
+ ],
+ "050_rand2x4_solve_t99": [
+  4.617553017393396,
+  10.971325021476739
+ ],
+ "050_rand2x4_solve_lists_better": 6,
+ "050_rand2x4_solve_above0_95": 1,
+ "050_rand2x4_solve_above0_99": 1,
+ "n_solve_above0_95": 12,
+ "n_threshold_above0_95": 6,
+ "n_solve_above0_99": 7,
+ "n_threshold_above0_99": 4,
+ "sota_axes_na": "\uc800\uc7a5\ub41c \ucc28\uc774\uc758 \uad6c\uac04\ub9cc \ub2e4\uc2dc \ub0b8\ub2e4"
+}

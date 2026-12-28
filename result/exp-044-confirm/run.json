@@ -1,0 +1,42 @@
+{
+  "exp": "exp-044-confirm",
+  "cmd": [
+    "nice",
+    "-n",
+    "10",
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p37_confirm.py"
+  ],
+  "exit_code": 0,
+  "start": "1798200757",
+  "end": "1798208623",
+  "git_rev": "445fcab7e45332b580177bd695f9fd9163c2ac4e",
+  "git_dirty": true,
+  "metrics_sha256": "3a08ee0081ae05763698fc22c50d517de4d351e9916976255d5825072c8afc85",
+  "code_hash": "5d1f3259b55ad20deacc7e237cfd270b5a88ae493560807cb7ce9964b60637b6",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": "36",
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

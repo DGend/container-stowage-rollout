@@ -1,0 +1,34 @@
+{
+  "exp": "exp-045-robust044",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p38_robust044.py"
+  ],
+  "exit_code": 0,
+  "start": "1798218945",
+  "end": "1798218954",
+  "git_rev": "445fcab7e45332b580177bd695f9fd9163c2ac4e",
+  "git_dirty": true,
+  "metrics_sha256": "9714c7e46c40d7a83351fe21959b8d1f2768c095c5106c6f342926ecf1b19b29",
+  "code_hash": "fcc9fe04ba3e6e5fed549fbc79aa354139bd7284d897370dc87f4c495524ce2f",
+  "device": "cpu",
+  "data": [],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

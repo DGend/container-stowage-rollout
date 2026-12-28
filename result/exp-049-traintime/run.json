@@ -1,0 +1,41 @@
+{
+  "exp": "exp-049-traintime",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p42_traintime.py"
+  ],
+  "exit_code": 0,
+  "start": "1798298286",
+  "end": "1798298291",
+  "git_rev": "530cf047a48139af53f45642754cf74332a53eaa",
+  "git_dirty": true,
+  "metrics_sha256": "60fd2392102bfa79354df00344362ec522609f4318337e643e15c107c67718e5",
+  "code_hash": "0850dc6972f1d75ff2ac13e086462afac6fc7c94df529f180c38659afdb9a8b6",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "exp": "exp-052-tint",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "-B",
+    "p45_tint.py"
+  ],
+  "exit_code": 0,
+  "start": "1798363630",
+  "end": "1798363632",
+  "git_rev": "0cc44c2638584dee7159fbc3a53073c06161dc4d",
+  "git_dirty": true,
+  "metrics_sha256": "92eeacd93b2bf3ab6679c6c2604cbfe4e052686d5f174171201de9f6f984e0bf",
+  "code_hash": "9fc812a8074914e1d6d29f271388ccace4fa07c96748d82d2fbcee886924f88f",
+  "device": "cpu",
+  "data": [],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}
