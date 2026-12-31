@@ -1,0 +1,46 @@
+{
+  "exp": "exp-057-costrule-dtu",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "-B",
+    "p50_costrule_dtu.py"
+  ],
+  "exit_code": 0,
+  "start": "1798620656",
+  "end": "1798620662",
+  "git_rev": "c6ce46902cc3535119de567ed418dbb69c89b232",
+  "git_dirty": true,
+  "metrics_sha256": "2c524b1766fac7c3b78bf355cf785dfbead2596cdf141620c9c862f208394697",
+  "code_hash": "90f30328788fe06abe1611a05482cd34e660e3a23c25e71af39d8895062d7c35",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    },
+    {
+      "name": "stowage-masterplanning",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

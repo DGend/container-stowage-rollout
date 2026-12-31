@@ -1,0 +1,41 @@
+{
+  "exp": "exp-056-robust055",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p49_robust055.py"
+  ],
+  "exit_code": 0,
+  "start": "1798618124",
+  "end": "1798618133",
+  "git_rev": "a8ce315d5312de1aaada50378b1cca1a856c45c2",
+  "git_dirty": true,
+  "metrics_sha256": "e8eb3b35b5530b16e75ae4a79950fcaab81ec97d1e720bf9fb8c9d68ee04b814",
+  "code_hash": "83db101d3f3576c9713cdb40f9e90b5705b76b7c8ebe86f7ae6e7785bf315e44",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "exp": "exp-055-dtu-confirm",
+  "cmd": [
+    "/home/user/anaconda3/envs/cargorl/bin/python",
+    "p48_confirm.py"
+  ],
+  "exit_code": 0,
+  "start": "1798608260",
+  "end": "1798609414",
+  "git_rev": "f708a6321b0dfd1ec50523c6e9ed66f8cd5cd637",
+  "git_dirty": true,
+  "metrics_sha256": "be65bd8533a7c39ed62b4107ce2a985c8cca0c5de6b121f8197f51ffdd9c4817",
+  "code_hash": "3b92326d1bdc3b407c5e7a813ae8cae8c5625507f86ec41bd4cb2b3898c6b691",
+  "device": "cpu",
+  "data": [
+    {
+      "name": "stowage-benchmark",
+      "sig": "dir"
+    },
+    {
+      "name": "stowage-masterplanning",
+      "sig": "dir"
+    }
+  ],
+  "for": [
+    "E9"
+  ],
+  "env": {
+    "P13_PROCS": null,
+    "P34_PROCS": null,
+    "P35_PROCS": null,
+    "P36_PROCS": null,
+    "P37_PROCS": null,
+    "P39_PROCS": null,
+    "P3_ITERS": null,
+    "P3_KEYS": null,
+    "P3_PROCS": null,
+    "P41_PROCS": null,
+    "P6_SRC": null,
+    "P7_PROCS": null,
+    "P7_TLIM": null,
+    "PREREG": null,
+    "PREREG_SRC": null
+  }
+}

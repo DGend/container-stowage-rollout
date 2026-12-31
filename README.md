@@ -6,6 +6,8 @@ Experiments compare loading rules, learned policies, and rollout with and withou
 1. Python 3.10, then `pip install -r requirements.txt`.
 2. Get the stowage planning benchmark of Larsen and Pacino from its authors (CC0 1.0). It is not included here.
 3. `export STOWAGE_BENCHMARK=/path/to/benchmark` (the folder with `vessel_data/` and `container_instances/`).
+4. For `p48_confirm.py` and `p50_costrule_dtu.py`, also get the master planning benchmark of Pacino from its authors, and
+   `export STOWAGE_MASTERPLANNING=/path/to/benchmark` (the folder with `Instances/`). It is not included here either.
 
 ## Run
 Every script writes to `PWW_RESULT_DIR`. Use a new folder, so that the published results stay untouched.
@@ -29,6 +31,9 @@ Every script writes to `PWW_RESULT_DIR`. Use a new folder, so that the published
 | `exp-051-costrule` | `p44_costrule.py` | metrics |
 | `exp-052-tint` | `p45_tint.py` | metrics |
 | `exp-053-soft044` | `p46_soft044.py` | metrics |
+| `exp-055-dtu-confirm` | `p48_confirm.py` | metrics, per instance |
+| `exp-056-robust055` | `p49_robust055.py` | metrics |
+| `exp-057-costrule-dtu` | `p50_costrule_dtu.py` | metrics, per instance |
 
 `metrics.json` holds the reported values, `raw.json` the values per instance, and `run.json` the command and exit code of the original run.
 `registered/` holds the criteria written before the experiments, in Korean. Experiments without a file there were not registered.
@@ -36,4 +41,4 @@ Seeds are constants in the scripts. Two absolute paths were replaced for this re
 
 ## License
 MIT License, see `LICENSE`.
-The benchmark of Larsen and Pacino is not part of this release and keeps its own license (CC0 1.0).
+The two benchmarks are not part of this release and keep their own licenses. That of Larsen and Pacino is CC0 1.0.
